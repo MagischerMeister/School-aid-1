@@ -1,0 +1,7 @@
+*.env
+android-alarm-app/app/google-services.json
+firebase-service-account*.json
+.idea/
+android-alarm-app/.gradle/
+android-alarm-app/build/
+android-alarm-app/app/build/

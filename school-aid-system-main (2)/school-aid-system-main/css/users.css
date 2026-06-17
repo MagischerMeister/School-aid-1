@@ -1,0 +1,334 @@
+.users-page {
+    max-width: 1280px;
+}
+
+.user-layout {
+    display: grid;
+    gap: 18px;
+}
+
+.user-create-panel,
+.users-list-panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.panel-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.panel-head p {
+    margin: 6px 0 0;
+}
+
+.user-create-form {
+    display: grid;
+    gap: 14px;
+}
+
+.compact-import {
+    padding: 0;
+}
+
+.compact-import summary {
+    cursor: pointer;
+    padding: 12px 14px;
+    color: var(--mint-dark);
+    font-weight: 800;
+}
+
+.compact-import > p,
+.compact-import-form {
+    margin: 0 14px 14px;
+}
+
+.user-form-grid,
+.user-edit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.user-form-grid label,
+.user-edit-grid label {
+    display: grid;
+    gap: 6px;
+}
+
+.optional-fields {
+    display: none;
+}
+
+.tag-fieldset {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px;
+    margin: 0;
+    background: var(--panel-soft);
+}
+
+.tag-fieldset legend {
+    padding: 0 6px;
+    color: var(--mint-dark);
+    font-weight: 700;
+}
+
+.tag-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.tag-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    width: auto;
+    cursor: pointer;
+}
+
+.tag-check input {
+    width: auto;
+}
+
+.tag-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--tag-color, var(--mint));
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.user-section-divider {
+    height: 1px;
+    margin: 2px 0;
+    background: var(--line);
+}
+
+.role-section {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--panel-soft);
+}
+
+.role-section + .role-section {
+    margin-top: 14px;
+}
+
+.role-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 15px;
+    background: linear-gradient(90deg, var(--mint-soft), #fff);
+    border-left: 4px solid var(--role-color, var(--mint));
+}
+
+.role-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.role-title h4 {
+    margin: 0;
+}
+
+.role-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 28px;
+    padding: 0 9px;
+    border-radius: 999px;
+    background: #fff;
+    color: var(--mint-dark);
+    font-weight: 800;
+}
+
+.icon-toggle {
+    width: 36px;
+    min-height: 36px;
+    padding: 0;
+    border: 1px solid var(--line-strong) !important;
+    background: #fff !important;
+    color: var(--mint-dark) !important;
+}
+
+.user-card-list {
+    display: grid;
+    gap: 10px;
+    padding: 12px;
+}
+
+.user-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px;
+    background: #fff;
+}
+
+.user-card-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.user-identity {
+    min-width: 0;
+}
+
+.user-identity h5 {
+    margin: 0 0 4px;
+    font-size: 16px;
+}
+
+.user-meta {
+    margin: 0;
+    color: var(--muted);
+}
+
+.user-card-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.gender-pill {
+    display: inline-flex;
+    align-items: center;
+    min-height: 28px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--blue-soft);
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.user-delete-form {
+    display: none;
+}
+
+.user-edit-form {
+    margin-top: 12px;
+}
+
+.user-detail-panel {
+    display: none;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+}
+
+.reset-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.reset-row > div {
+    flex: 1 1 240px;
+}
+
+.tag-edit-group p {
+    margin: 0 0 8px;
+    color: #344054;
+    font-weight: 700;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(15, 33, 27, 0.52);
+}
+
+.modal-card {
+    width: min(560px, 100%);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    padding: 20px;
+}
+
+.modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.modal-head p {
+    margin: 6px 0 0;
+}
+
+.modal-close {
+    width: 34px;
+    min-height: 34px;
+    padding: 0;
+    background: transparent !important;
+    color: var(--muted) !important;
+    border: 1px solid var(--line) !important;
+    font-size: 22px;
+}
+
+.modal-details {
+    display: grid;
+    gap: 9px;
+}
+
+.modal-details p {
+    margin: 0;
+}
+
+.modal-details code {
+    font-size: 1.05em;
+}
+
+@media (max-width: 920px) {
+    .user-form-grid,
+    .user-edit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .user-card-head,
+    .panel-head {
+        display: block;
+    }
+
+    .user-card-actions {
+        margin-top: 12px;
+    }
+}

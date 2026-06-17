@@ -1,0 +1,7 @@
+Add these values to your local .env file after creating a Firebase project:
+
+FIREBASE_PROJECT_ID=your-firebase-project-id
+FIREBASE_SERVICE_ACCOUNT=firebase-service-account.json
+
+Download the Firebase service account JSON from Firebase/Google Cloud and put it
+at the path above. Do not commit that JSON file.

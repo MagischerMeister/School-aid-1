@@ -1,0 +1,263 @@
+.calendar-page,
+.shift-create-page {
+    max-width: 1220px;
+    overflow-x: hidden;
+}
+
+.calendar-edit-form {
+    display: grid;
+    gap: 16px;
+}
+
+.repeat-week-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.repeat-week-panel h2 {
+    margin-bottom: 6px;
+}
+
+.repeat-week-panel p {
+    margin: 4px 0 0;
+}
+
+.repeat-week-form {
+    display: grid;
+    gap: 8px;
+    justify-items: end;
+}
+
+.visible-week-label {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.fc .own-shift-event {
+    background-color: #18794e !important;
+    border-color: #0f7b5f !important;
+    color: #fff !important;
+}
+
+.fc .repeat-template-week {
+    background: rgba(47, 191, 143, 0.18) !important;
+}
+
+.fc .repeat-template-label {
+    border: 0 !important;
+    background: #dff7ee !important;
+    color: #0f7b5f !important;
+    font-weight: 800;
+}
+
+#calendar,
+.fc,
+.fc-view-harness,
+.fc-scrollgrid {
+    max-width: 100%;
+}
+
+#calendar {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+}
+
+.fc .fc-toolbar {
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.fc .fc-toolbar-chunk {
+    min-width: 0;
+}
+
+.fc .fc-view-harness {
+    overflow-x: auto;
+}
+
+.edit-time-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.edit-time-item {
+    display: grid;
+    gap: 6px;
+}
+
+.edit-time-item span {
+    display: block;
+    min-height: 38px;
+    padding: 9px 10px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--panel-soft);
+}
+
+.shift-role-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.shift-role-panel,
+.section-card {
+    background: var(--panel) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: 8px !important;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04) !important;
+    padding: 16px !important;
+    margin-bottom: 14px !important;
+}
+
+.shift-role-panel h4,
+.section-card h3 {
+    margin: 0 0 14px !important;
+    padding-left: 10px !important;
+    border-left: 4px solid var(--mint) !important;
+    color: var(--text) !important;
+}
+
+.shift-role-panel .form-group,
+.section-card .form-group {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 6px !important;
+    margin-bottom: 12px !important;
+    align-items: stretch !important;
+}
+
+.shift-role-panel .form-group label,
+.section-card .form-group label {
+    width: auto !important;
+    color: #344054 !important;
+}
+
+.modal-content {
+    max-width: 900px;
+}
+
+.modal-actions,
+.action-buttons {
+    display: flex !important;
+    justify-content: flex-end !important;
+    gap: 10px !important;
+    flex-wrap: wrap !important;
+}
+
+.create-container {
+    max-width: 1220px !important;
+}
+
+.form-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+}
+
+.form-col {
+    min-width: 0 !important;
+}
+
+.section-card select,
+.section-card input[type="datetime-local"] {
+    background: #fff !important;
+    border: 1px solid #cbd5d1 !important;
+    border-radius: 6px !important;
+    color: var(--text) !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 9px 10px !important;
+}
+
+.dynamic-container {
+    background: var(--panel-soft) !important;
+    border: 1px solid var(--line);
+    border-radius: 8px !important;
+    padding: 10px !important;
+}
+
+.duplicate-warning {
+    border-radius: 8px !important;
+    text-align: left !important;
+    margin-top: 10px !important;
+}
+
+.action-buttons {
+    border-top: 1px solid var(--line) !important;
+    margin-top: 16px !important;
+    padding-top: 16px !important;
+}
+
+@media (max-width: 860px) {
+    .repeat-week-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .repeat-week-form {
+        justify-items: stretch;
+    }
+
+    .edit-time-grid,
+    .shift-role-grid,
+    .form-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+@media (max-width: 720px) {
+    .calendar-page {
+        width: calc(100% - 12px);
+    }
+
+    #calendar {
+        padding: 8px;
+    }
+
+    .fc .fc-scrollgrid {
+        min-width: 760px;
+    }
+
+    .calendar-shell {
+        min-height: 560px;
+    }
+
+    .fc .fc-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .fc .fc-toolbar-title {
+        font-size: 17px;
+        white-space: normal;
+    }
+
+    .fc .fc-button {
+        padding: 6px 9px;
+        font-size: 13px;
+    }
+
+    .fc .fc-timegrid-axis {
+        width: 38px !important;
+    }
+
+    .modal {
+        padding: 10px;
+    }
+
+    .modal-content {
+        margin: 10px auto;
+        padding: 14px;
+    }
+
+    .medic-item {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}

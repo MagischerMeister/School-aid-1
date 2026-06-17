@@ -1,0 +1,173 @@
+.absence-page {
+    max-width: 1120px;
+}
+
+.absence-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 16px;
+    align-items: end;
+    margin-bottom: 18px;
+}
+
+.absence-hero p {
+    margin: 8px 0 0;
+}
+
+.storage-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: var(--mint-soft);
+    color: var(--mint-dark);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.absence-layout {
+    display: grid;
+    gap: 16px;
+}
+
+.absence-panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.absence-panel-head {
+    margin-bottom: 14px;
+}
+
+.absence-panel-head p {
+    margin: 6px 0 0;
+}
+
+.absence-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(220px, 1fr));
+    gap: 14px;
+}
+
+.absence-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 16px;
+    background: var(--panel-soft);
+}
+
+.absence-card.emergency {
+    background: #fff7f6;
+    border-color: #f4c2bd;
+}
+
+.absence-card form {
+    display: grid;
+    gap: 12px;
+}
+
+.absence-card h3 {
+    margin-bottom: 6px;
+}
+
+.absence-card p {
+    margin: 0;
+}
+
+.today-note {
+    color: var(--mint-dark);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.date-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.date-grid label,
+.absence-card label {
+    display: grid;
+    gap: 6px;
+}
+
+.status-form {
+    margin-bottom: 16px;
+}
+
+.status-form .grid {
+    grid-template-columns: minmax(220px, 1fr) auto;
+    align-items: end;
+}
+
+.status-submit {
+    align-self: end;
+}
+
+.shift-list,
+.history-list {
+    display: grid;
+    gap: 10px;
+}
+
+.shift,
+.history-row {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 13px;
+    background: #fff;
+}
+
+.shift-head,
+.history-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.shift-time {
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.shift-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.history-row p {
+    margin: 8px 0;
+}
+
+.history-row > .muted,
+.history-row > p.muted {
+    display: none;
+}
+
+.absence-status-line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.history-row form {
+    margin-top: 10px;
+}
+
+@media (max-width: 860px) {
+    .absence-hero,
+    .absence-actions,
+    .status-form,
+    .date-grid {
+        grid-template-columns: 1fr;
+    }
+}
